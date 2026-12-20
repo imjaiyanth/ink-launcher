@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ink</string>
+    <string name="settings">Launcher settings</string>
+    <string name="search_hint">Search apps</string>
+    <string name="no_apps">No apps found</string>
+    <string name="home_empty">Swipe up for your apps.\nLong-press any app to pin it here.</string>
+    <string name="first_hint">swipe up for apps · hold for settings</string>
+    <string name="set_default">Set Ink as your home app</string>
+</resources>

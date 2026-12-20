@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink_white">#FFFFFF</color>
+    <color name="ink_black">#000000</color>
+    <color name="ink_light_secondary">#7A7A7A</color>
+    <color name="ink_dark_primary">#F2F2F2</color>
+    <color name="ink_dark_secondary">#8C8C8C</color>
+    <color name="ink_light_pressed">#14000000</color>
+    <color name="ink_dark_pressed">#1FFFFFFF</color>
+</resources>

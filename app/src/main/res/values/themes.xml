@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light: white background, black icons and text. -->
+    <style name="Theme.Ink" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/ink_white</item>
+        <item name="android:colorBackground">@color/ink_white</item>
+        <item name="android:textColorPrimary">@color/ink_black</item>
+        <item name="android:textColorSecondary">@color/ink_light_secondary</item>
+        <item name="android:textColorHint">@color/ink_light_secondary</item>
+        <item name="android:colorAccent">@color/ink_black</item>
+        <item name="android:colorPrimary">@color/ink_black</item>
+        <item name="android:colorControlHighlight">@color/ink_light_pressed</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowShowWallpaper">false</item>
+    </style>
+
+    <!-- Dark: black background, white icons and text. -->
+    <style name="Theme.Ink.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink_black</item>
+        <item name="android:colorBackground">@color/ink_black</item>
+        <item name="android:textColorPrimary">@color/ink_dark_primary</item>
+        <item name="android:textColorSecondary">@color/ink_dark_secondary</item>
+        <item name="android:textColorHint">@color/ink_dark_secondary</item>
+        <item name="android:colorAccent">@color/ink_dark_primary</item>
+        <item name="android:colorPrimary">@color/ink_dark_primary</item>
+        <item name="android:colorControlHighlight">@color/ink_dark_pressed</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowShowWallpaper">false</item>
+    </style>
+</resources>
